@@ -1,5 +1,7 @@
 # Google Transparency Report Analysis Agent Instructions
 
+Read [repository knowledge](./okf/index.md) and [workspace rules](C:/ws/AGENTS.md).
+
 ## Scope
 
 This repository (`chirag127/google-transparency-report-analysis`) provides reproducible Python data analysis, Jupyter notebooks, and a Chart.js static visualization site (`gtra` package) for Google's Transparency Report datasets.
